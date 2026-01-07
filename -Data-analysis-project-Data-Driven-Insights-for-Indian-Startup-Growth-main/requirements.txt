@@ -1,0 +1,18 @@
+# project dependencies
+
+
+pyodbc  # a package for creating connection strings to your remote database
+python-dotenv # a package for creating environment variables that will help you hide sensitve configuration informantion such as database credentials andAPI keys
+pandas
+numpy 
+matplotlib
+seaborn
+fuzzywuzzy
+prettytable
+spicy
+scikit-posthocs
+pingouin
+scipy
+re
+openpyxl
+LinearSegmentedColormap
